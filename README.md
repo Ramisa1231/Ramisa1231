@@ -9,7 +9,7 @@ I build and evaluate **safety-aware AI systems**, including grounded RAG applica
 📍 Adelaide, Australia
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-b8f34b?style=for-the-badge&logo=github&logoColor=111111)](https://ramisa1231.github.io/ramisa-portfolio/)
-[![CV](https://img.shields.io/badge/CV-Download-b8f34b?style=for-the-badge&logo=adobeacrobatreader&logoColor=111111)](https://ramisa1231.github.io/ramisa-portfolio/assets/Ramisa-Fariha-CV-2026-12-18-v2.pdf)
+[![CV](https://img.shields.io/badge/CV-Download-b8f34b?style=for-the-badge&logo=adobeacrobatreader&logoColor=111111)](https://ramisa1231.github.io/ramisa-portfolio/assets/Ramisa-Fariha-CV-2026-12-18-v3.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/syedaramisafariha)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramifariha123@gmail.com)
 
@@ -101,7 +101,7 @@ Technical discovery · documentation · stakeholder collaboration · university 
 I’m interested in applied AI, AI engineering, software engineering, and technical consulting roles where technical judgement and stakeholder collaboration matter.
 
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ramifariha123@gmail.com)
-[![CV](https://img.shields.io/badge/CV-Download-b8f34b?style=flat-square&logo=adobeacrobatreader&logoColor=111111)](https://ramisa1231.github.io/ramisa-portfolio/assets/Ramisa-Fariha-CV-2026-12-18-v2.pdf)
+[![CV](https://img.shields.io/badge/CV-Download-b8f34b?style=flat-square&logo=adobeacrobatreader&logoColor=111111)](https://ramisa1231.github.io/ramisa-portfolio/assets/Ramisa-Fariha-CV-2026-12-18-v3.pdf)
 
 ---
 
